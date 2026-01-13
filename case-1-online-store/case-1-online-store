@@ -1,1 +1,32 @@
+# Case 1: Online Store Business Analysis
+
+## Project description
+Business analysis of an online electronics store aimed at improving the order process and reducing cancellations.
+
+## Business problem
+Customers experience difficulties during order placement:
+- Long checkout process
+- No clear order status
+- High order cancellation rate
+
+## My role
+Junior Business Analyst
+
+## What I did
+- Analyzed AS-IS order process
+- Identified bottlenecks and issues
+- Designed TO-BE process
+- Created business and functional requirements
+- Prepared user stories with acceptance criteria
+
+## Artifacts
+- AS-IS process diagram (BPMN)
+- TO-BE process diagram (BPMN)
+- Requirements document
+- User stories
+
+## Tools
+- Google Docs
+- draw.io (BPMN)
+- GitHub
 
